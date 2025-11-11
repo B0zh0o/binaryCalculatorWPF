@@ -1,0 +1,225 @@
+﻿<Page x:Class="binaryCalculatorWPF.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:binaryCalculatorWPF"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MainPage">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Button Name="BinaryToDecimalButton" Content="2 => 10" Foreground="#ffd500" FontSize="24" FontFamily="Courier New" VerticalAlignment="Stretch" Background="#242442" Grid.Column="0" Click="GoTo_BinaryToDecimalPage">
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Background" Value="#242442"/>
+                    <Setter Property="FontSize" Value="24"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}">
+                                    <Border x:Name="hoverBorder" BorderThickness="2" BorderBrush="Transparent">
+                                        <ContentPresenter 
+                            x:Name="contentPresenter"
+                            Content="{TemplateBinding Content}"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center">
+                                            <ContentPresenter.LayoutTransform>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                            </ContentPresenter.LayoutTransform>
+                                        </ContentPresenter>
+                                    </Border>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <EventTrigger RoutedEvent="MouseEnter">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleX"
+                                        To="1.3"
+                                        Duration="0:0:0:0.1"/>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleY"
+                                        To="1.3"
+                                        Duration="0:0:0:0.1"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+
+                                    <EventTrigger RoutedEvent="MouseLeave">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleX"
+                                        To="1"
+                                        Duration="0:0:0:0.3"/>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleY"
+                                        To="1"
+                                        Duration="0:0:0:0.3"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="hoverBorder" Property="BorderBrush" Value="White"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+
+                </Style>
+            </Button.Style>
+        </Button>
+
+
+        <Button Name="DecimalToBinaryButton" Content="10 => 2" Foreground="#ffd500" FontSize="24" FontFamily="Courier New" VerticalAlignment="Stretch" Background="#242442" Grid.Column="1" Click="GoTo_DecimalToBinaryPage">
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Background" Value="#242442"/>
+                    <Setter Property="FontSize" Value="24"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}">
+                                    <Border x:Name="hoverBorder" BorderThickness="2" BorderBrush="Transparent">
+                                        <ContentPresenter 
+                                        x:Name="contentPresenter"
+                                        Content="{TemplateBinding Content}"
+                                        HorizontalAlignment="Center"
+                                        VerticalAlignment="Center">
+                                            <ContentPresenter.LayoutTransform>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                            </ContentPresenter.LayoutTransform>
+                                        </ContentPresenter>
+                                    </Border>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <EventTrigger RoutedEvent="MouseEnter">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                                    Storyboard.TargetName="contentPresenter"
+                                                    Storyboard.TargetProperty="LayoutTransform.ScaleX"
+                                                    To="1.3"
+                                                    Duration="0:0:0:0.1"/>
+                                                <DoubleAnimation
+                                                    Storyboard.TargetName="contentPresenter"
+                                                    Storyboard.TargetProperty="LayoutTransform.ScaleY"
+                                                    To="1.3"
+                                                    Duration="0:0:0:0.1"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+
+                                    <EventTrigger RoutedEvent="MouseLeave">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                                    Storyboard.TargetName="contentPresenter"
+                                                    Storyboard.TargetProperty="LayoutTransform.ScaleX"
+                                                    To="1"
+                                                    Duration="0:0:0:0.3"/>
+                                                <DoubleAnimation
+                                                    Storyboard.TargetName="contentPresenter"
+                                                    Storyboard.TargetProperty="LayoutTransform.ScaleY"
+                                                    To="1"
+                                                    Duration="0:0:0:0.3"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="hoverBorder" Property="BorderBrush" Value="White"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                    
+                </Style>
+            </Button.Style>
+        </Button>
+
+
+        <Button Name="ThirdButton" Content="neshto" Foreground="#ffd500" FontSize="24" FontFamily="Courier New" VerticalAlignment="Stretch" Background="#242442" Grid.Column="2" Click="ThirdButton_Clicked">
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Background" Value="#242442"/>
+                    <Setter Property="FontSize" Value="24"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}">
+                                    <Border x:Name="hoverBorder" BorderThickness="2" BorderBrush="Transparent">
+                                        <ContentPresenter 
+                            x:Name="contentPresenter"
+                            Content="{TemplateBinding Content}"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center">
+                                            <ContentPresenter.LayoutTransform>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                            </ContentPresenter.LayoutTransform>
+                                        </ContentPresenter>
+                                    </Border>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <EventTrigger RoutedEvent="MouseEnter">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleX"
+                                        To="1.3"
+                                        Duration="0:0:0:0.1"/>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleY"
+                                        To="1.3"
+                                        Duration="0:0:0:0.1"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+
+                                    <EventTrigger RoutedEvent="MouseLeave">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleX"
+                                        To="1"
+                                        Duration="0:0:0:0.3"/>
+                                                <DoubleAnimation
+                                        Storyboard.TargetName="contentPresenter"
+                                        Storyboard.TargetProperty="LayoutTransform.ScaleY"
+                                        To="1"
+                                        Duration="0:0:0:0.3"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="hoverBorder" Property="BorderBrush" Value="White"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+
+                </Style>
+            </Button.Style>
+        </Button>
+        <!--<ComboBox Name="myComboBox" Width="70" Height ="20"  SelectionChanged="myComboBox_SelectionChanged">
+            <ComboBoxItem Content="2 => 10"/>
+            <ComboBoxItem Content="10 => 2"/>
+        </ComboBox>-->
+    </Grid>
+</Page>

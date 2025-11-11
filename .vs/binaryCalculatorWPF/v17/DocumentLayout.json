@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|c:\\users\\bozhi\\source\\repos\\binarycalculatorwpf\\binarycalculatorwpf\\pages\\decimaltobinarypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|solutionrelative:binarycalculatorwpf\\pages\\decimaltobinarypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|c:\\users\\bozhi\\source\\repos\\binarycalculatorwpf\\binarycalculatorwpf\\pages\\binarytodecimalpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|solutionrelative:binarycalculatorwpf\\pages\\binarytodecimalpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|c:\\users\\bozhi\\source\\repos\\binarycalculatorwpf\\binarycalculatorwpf\\pages\\binarytodecimalpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|solutionrelative:binarycalculatorwpf\\pages\\binarytodecimalpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|c:\\users\\bozhi\\source\\repos\\binarycalculatorwpf\\binarycalculatorwpf\\pages\\decimaltobinarypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|solutionrelative:binarycalculatorwpf\\pages\\decimaltobinarypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B916A2C8-3340-4527-8F39-F372AA4C9262}|ConversionLogic\\ConversionLogicLibrary.csproj|c:\\users\\bozhi\\source\\repos\\binarycalculatorwpf\\conversionlogic\\converter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B916A2C8-3340-4527-8F39-F372AA4C9262}|ConversionLogic\\ConversionLogicLibrary.csproj|solutionrelative:conversionlogic\\converter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|c:\\users\\bozhi\\source\\repos\\binarycalculatorwpf\\binarycalculatorwpf\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE5E3DB9-408D-4A19-8776-142A798DDA49}|binaryCalculatorWPF\\binaryCalculatorWPF.csproj|solutionrelative:binarycalculatorwpf\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DecimalToBinaryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml",
+              "RelativeDocumentMoniker": "binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml",
+              "ToolTip": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml",
+              "RelativeToolTip": "binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-09T07:07:36.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DecimalToBinaryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml.cs",
+              "RelativeDocumentMoniker": "binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml.cs",
+              "RelativeToolTip": "binaryCalculatorWPF\\Pages\\DecimalToBinaryPage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwCcAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T07:07:38.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BinaryToDecimalPage.xaml",
+              "DocumentMoniker": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml",
+              "RelativeDocumentMoniker": "binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml",
+              "ToolTip": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml",
+              "RelativeToolTip": "binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-09T06:47:59.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BinaryToDecimalPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml.cs",
+              "RelativeDocumentMoniker": "binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml.cs",
+              "ToolTip": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml.cs",
+              "RelativeToolTip": "binaryCalculatorWPF\\Pages\\BinaryToDecimalPage.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAmwDYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:17:14.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "binaryCalculatorWPF\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\binaryCalculatorWPF\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "binaryCalculatorWPF\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-09T07:26:16.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Converter.cs",
+              "DocumentMoniker": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\ConversionLogic\\Converter.cs",
+              "RelativeDocumentMoniker": "ConversionLogic\\Converter.cs",
+              "ToolTip": "C:\\Users\\bozhi\\source\\repos\\binaryCalculatorWPF\\ConversionLogic\\Converter.cs",
+              "RelativeToolTip": "ConversionLogic\\Converter.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T18:26:03.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

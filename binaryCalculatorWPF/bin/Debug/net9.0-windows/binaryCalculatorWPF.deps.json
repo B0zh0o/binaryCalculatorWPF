@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "binaryCalculatorWPF/1.0.0": {
+        "dependencies": {
+          "ConversionLogicLibrary": "1.0.0"
+        },
+        "runtime": {
+          "binaryCalculatorWPF.dll": {}
+        }
+      },
+      "ConversionLogicLibrary/1.0.0": {
+        "runtime": {
+          "ConversionLogicLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "binaryCalculatorWPF/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ConversionLogicLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

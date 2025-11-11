@@ -1,0 +1,11 @@
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\bin\Debug\net9.0-windows\ConversionLogicLibrary.deps.json
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\bin\Debug\net9.0-windows\ConversionLogicLibrary.dll
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\bin\Debug\net9.0-windows\ConversionLogicLibrary.pdb
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ConversionLogicLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ConversionLogicLibrary.AssemblyInfoInputs.cache
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ConversionLogicLibrary.AssemblyInfo.cs
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ConversionLogicLibrary.csproj.CoreCompileInputs.cache
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ConversionLogicLibrary.dll
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\refint\ConversionLogicLibrary.dll
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ConversionLogicLibrary.pdb
+C:\Users\bozhi\source\repos\binaryCalculatorWPF\ConversionLogic\obj\Debug\net9.0-windows\ref\ConversionLogicLibrary.dll

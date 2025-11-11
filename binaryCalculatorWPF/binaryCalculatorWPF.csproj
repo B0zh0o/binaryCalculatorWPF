@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\skull.png" />
+    <None Remove="Images\skull_left.png" />
+    <None Remove="Images\skull_right.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ConversionLogic\ConversionLogicLibrary.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\skull_left.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\skull.png" />
+    <Resource Include="Images\skull_right.png" />
+  </ItemGroup>
+
+</Project>

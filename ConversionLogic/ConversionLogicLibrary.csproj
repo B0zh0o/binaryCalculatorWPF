@@ -1,0 +1,14 @@
+﻿
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework> 
+    <UseWPF>true</UseWPF>  
+  </PropertyGroup>
+<ItemGroup>
+  <Reference Include="PresentationCore" />
+  <Reference Include="WindowsBase" />
+</ItemGroup>
+
+</Project>
